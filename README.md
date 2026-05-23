@@ -173,7 +173,6 @@ Comandos suportados: `frente`, `re`, `parar`, `direita`, `esquerda`, `modo_auto`
 
 Feito com ☕ por
 
-**Daniel Rodrigues e Pedro Vairo**
+**Daniel Rodrigues**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Daniel_Rodrigues-181717?style=flat-square&logo=github)](https://github.com/dhex9)
-[![GitHub](https://img.shields.io/badge/GitHub-Pedro_Vairo-181717?style=flat-square&logo=github)](https://github.com/Kahooty388)
